@@ -21,3 +21,4 @@ from Maven Central and run it with the following command from the root of the re
     java -jar junit-platform-console-standalone-1.6.2.jar -cp target/classes:target/test-classes --scan-classpath
 
 
+[[http://www.north-winds.org/images/junit-console-runner.png]]
